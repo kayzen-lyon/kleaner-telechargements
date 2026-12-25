@@ -21,6 +21,7 @@ Les fichiers officiels de Kleaner sont publiés dans les [versions (Releases) de
 |---|---|
 | `Kleaner-Setup-win-x64.exe` | Installateur (Windows demande votre accord : dossier protégé Program Files) |
 | `Kleaner-portable-win-x64.zip` | Version portable : décompresser puis lancer `Kayzen Cleaner.exe` |
+| [`Kleaner-Android.apk`](https://github.com/kayzen-lyon/kleaner-telechargements/releases/tag/android-v1.0.0) | Téléphone Android 8.0 et plus ([présentation](https://kleaner.kayzen-lyon.com/android)) |
 | `SHA256.txt` | Empreintes pour vérifier les fichiers |
 
 Configuration : Windows 10 (version 2004 ou plus) ou Windows 11, 64 bits. **[Dernière version](https://github.com/kayzen-lyon/kleaner-telechargements/releases/latest)**
