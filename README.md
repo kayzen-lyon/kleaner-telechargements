@@ -19,7 +19,7 @@ Les fichiers officiels de Kleaner sont publiés dans les [versions (Releases) de
 
 | Fichier | Usage |
 |---|---|
-| `Kleaner-Setup-win-x64.exe` | Installateur, pour votre compte, sans droits administrateur |
+| `Kleaner-Setup-win-x64.exe` | Installateur (Windows demande votre accord : dossier protégé Program Files) |
 | `Kleaner-portable-win-x64.zip` | Version portable : décompresser puis lancer `Kayzen Cleaner.exe` |
 | `SHA256.txt` | Empreintes pour vérifier les fichiers |
 
@@ -30,7 +30,7 @@ Configuration : Windows 10 (version 2004 ou plus) ou Windows 11, 64 bits. **[Der
 - **Nettoyage avec aperçu** : caches de Chrome, Edge, Firefox, Brave et Opera, fichiers temporaires de Windows, miniatures, rapports d'erreurs, corbeille, cache DNS. Chaque élément affiche sa taille et son niveau de risque avant suppression.
 - **Retour en arrière** : ce qui n'est pas un cache régénérable passe 7 jours en quarantaine et se restaure en un clic.
 - **Disques** : optimisation des SSD (TRIM), défragmentation des disques durs, santé des disques, gros fichiers et doublons.
-- **Démarrage et logiciels** : programmes lancés avec Windows, mises à jour des logiciels via winget.
+- **Démarrage et logiciels** : programmes, applis du Store, tâches et services lancés avec Windows, mises à jour des logiciels via winget.
 - **Assistant « Optimiser mon PC de A à Z »** : bilan, point de restauration, antivirus, mises à jour, nettoyage, démarrage, disques, étape par étape.
 - **Boîte à outils et kit de secours** : 26 outils cachés de Windows en un clic, Microsoft Defender, réparation DISM et SFC, clé de secours, analyse des clés USB.
 - **Registre et pilotes** : références à des programmes supprimés (avec sauvegarde `.reg`), périphériques en erreur, pilotes anciens ou non signés.
