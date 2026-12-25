@@ -34,6 +34,7 @@ Configuration : Windows 10 (version 2004 ou plus) ou Windows 11, 64 bits. **[Der
 - **Assistant « Optimiser mon PC de A à Z »** : bilan, point de restauration, antivirus, mises à jour, nettoyage, démarrage, disques, étape par étape.
 - **Boîte à outils et kit de secours** : 26 outils cachés de Windows en un clic, Microsoft Defender, réparation DISM et SFC, clé de secours, analyse des clés USB.
 - **Registre et pilotes** : références à des programmes supprimés (avec sauvegarde `.reg`), périphériques en erreur, pilotes anciens ou non signés.
+- **Télémétrie Windows** : jusqu'à 28 protections réversibles contre l'envoi de données, le suivi et la publicité de Windows ; mises à jour de sécurité et antivirus non touchés.
 - **Confidentialité** : aucun compte, aucune publicité, aucune télémétrie ; Kleaner ne se connecte pas à Internet de lui-même.
 
 ## Questions fréquentes
